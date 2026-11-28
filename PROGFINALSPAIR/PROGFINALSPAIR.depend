@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1795832489 source:c:\progfinalspair\main.cpp
+	<iostream>
+	<iomanip>
+	<string>
+
